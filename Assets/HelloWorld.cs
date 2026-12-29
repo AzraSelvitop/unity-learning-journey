@@ -10,5 +10,19 @@ public class HelloWorld : MonoBehaviour
     void Start()
     {
         Debug.Log(playerName + " has " + health + " health.");
+
+        // Check the player's condition
+        if (health <= 0)
+        {
+            Debug.Log("Game Over");
+        }
+        else if (health < 30)
+        {
+            Debug.Log("Low health!");
+        }
+        else
+        {
+            Debug.Log("Player is fine.");
+        }
     }
 }
